@@ -1,4 +1,5 @@
-# Projekt Data Analytics – Struktur der deutschen Gastronomiebranche
+# Structure of the German Restaurant Industry
+
 
 This repository contains the code for the project **“Struktur der deutschen Gastronomiebranche”**. The analysis is based on platform data collected from **speisekarte.de** in November 2025.
 
