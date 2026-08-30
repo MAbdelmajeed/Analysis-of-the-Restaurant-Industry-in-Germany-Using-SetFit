@@ -14,7 +14,9 @@ Since important structural characteristics are not consistently available as str
 - Opening-hours class
 - Chain vs. independent
 
-A reproducible, stratified sample of **500 restaurants** was manually labeled and used for model development. The modeling workflow included a majority-class baseline, learning curves, hyperparameter search, cross-validated evaluation, and final inference on the complete analysis population.
+A reproducible, stratified sample of **500 restaurants** was manually labeled and used for model development.
+
+SetFit was selected because the project combines a large unlabeled population with a comparatively small manually labeled dataset, making sample-efficient transfer learning particularly suitable for the task. **Model development followed a staged validation strategy:** majority-class baseline → learning curves → hyperparameter search → cross-validated evaluation → full-population inference. Macro-F1 was used as a primary evaluation measure to account for class imbalance across several classification tasks.
 
 The final models achieved strong macro-F1 scores for four of the five classification tasks:
 
